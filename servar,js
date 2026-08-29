@@ -1,0 +1,52 @@
+const express = require("express");
+const mongoose = require("mongoose");
+const cors = require("cors");
+const dotenv = require("dotenv");
+
+dotenv.config();
+
+const app = express();
+
+app.use(cors());
+app.use(express.json());
+
+mongoose
+  .connect(process.env.MONGO_URI)
+  .then(() => {
+    console.log("MongoDB Connected");
+
+    app.listen(5000, () => {
+      console.log("Server running on http://localhost:5000");
+    });
+  })
+  .catch((error) => {
+    console.log("MongoDB Error:", error);
+  });
+
+app.get("/", (req, res) => {
+  res.send("Kalpesh Portfolio Backend Running 🚀");
+});
+
+app.post("/api/contact", async (req, res) => {
+  try {
+    const { name, brand, email, service, message } = req.body;
+
+    console.log({
+      name,
+      brand,
+      email,
+      service,
+      message,
+    });
+
+    res.status(201).json({
+      success: true,
+      message: "Collaboration request received!",
+    });
+  } catch (error) {
+    res.status(500).json({
+      success: false,
+      message: "Server error",
+    });
+  }
+});

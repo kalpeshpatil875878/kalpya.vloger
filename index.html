@@ -1,0 +1,2682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta
+    name="description"
+    content="Kalpesh Patil — Kalpya.vloger. Food, Fashion, Travel and Lifestyle Creator from Surat."
+  />
+
+  <title>Kalpesh Patil | Creator Portfolio</title>
+
+  <style>
+    /* =========================
+       ROOT
+    ========================== */
+    :root {
+      --bg: #07080c;
+      --bg2: #0c0e14;
+      --card: #11131b;
+      --card2: #171a24;
+
+      --white: #ffffff;
+      --text: #f5f5f7;
+      --muted: #a5a9b5;
+
+      --pink: #ff4d8d;
+      --purple: #8b5cf6;
+      --blue: #4f8cff;
+      --green: #35e889;
+
+      --border: rgba(255, 255, 255, 0.1);
+
+      --max: 1200px;
+      --radius: 25px;
+    }
+
+    /* =========================
+       RESET
+    ========================== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family:
+        Inter,
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+      background:
+        radial-gradient(
+          circle at 80% 5%,
+          rgba(139, 92, 246, 0.18),
+          transparent 30%
+        ),
+        radial-gradient(
+          circle at 10% 25%,
+          rgba(255, 77, 141, 0.12),
+          transparent 28%
+        ),
+        var(--bg);
+
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    button,
+    input,
+    textarea {
+      font: inherit;
+    }
+
+    .container {
+      width: min(var(--max), calc(100% - 40px));
+      margin: auto;
+    }
+
+    /* =========================
+       SCROLL BAR
+    ========================== */
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--bg);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(var(--pink), var(--purple));
+      border-radius: 20px;
+    }
+
+    /* =========================
+       NAVBAR
+    ========================== */
+
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 999;
+
+      background: rgba(7, 8, 12, 0.75);
+      backdrop-filter: blur(20px);
+
+      border-bottom: 1px solid transparent;
+      transition: 0.3s;
+    }
+
+    .nav.scrolled {
+      border-color: var(--border);
+    }
+
+    .nav-inner {
+      height: 78px;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-size: 23px;
+      font-weight: 900;
+      letter-spacing: -1px;
+    }
+
+    .brand span {
+      color: var(--pink);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+
+      font-size: 14px;
+      color: #d9dbe4;
+    }
+
+    .nav-links a {
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: white;
+    }
+
+    .nav-cta {
+      padding: 11px 18px;
+      background: white;
+      color: #08090d;
+      border-radius: 999px;
+      font-weight: 800;
+    }
+
+    .menu {
+      display: none;
+
+      background: none;
+      border: 0;
+
+      color: white;
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    /* =========================
+       HERO
+    ========================== */
+
+    .hero {
+      min-height: 100vh;
+
+      display: flex;
+      align-items: center;
+
+      padding: 150px 0 100px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+
+      gap: 70px;
+
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+
+      padding: 9px 14px;
+
+      border: 1px solid var(--border);
+      border-radius: 999px;
+
+      background: rgba(255, 255, 255, 0.04);
+
+      color: #d9dce5;
+      font-size: 13px;
+
+      margin-bottom: 25px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+
+      border-radius: 50%;
+
+      background: var(--green);
+
+      box-shadow: 0 0 18px var(--green);
+    }
+
+    h1 {
+      font-size: clamp(55px, 7vw, 95px);
+
+      line-height: 0.94;
+
+      letter-spacing: -0.07em;
+
+      max-width: 800px;
+    }
+
+    .gradient {
+      background:
+        linear-gradient(
+          90deg,
+          white,
+          #ff8bb5,
+          #9c82ff
+        );
+
+      -webkit-background-clip: text;
+      background-clip: text;
+
+      color: transparent;
+    }
+
+    .hero-copy {
+      max-width: 670px;
+
+      margin: 28px 0 32px;
+
+      color: var(--muted);
+
+      font-size: 18px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+
+      padding: 14px 21px;
+
+      border: 1px solid var(--border);
+
+      border-radius: 14px;
+
+      font-weight: 800;
+
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+    }
+
+    .primary {
+      background: white;
+      color: #08090d;
+    }
+
+    .secondary {
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    /* PROFILE */
+
+    .profile-wrap {
+      position: relative;
+
+      display: flex;
+      justify-content: center;
+    }
+
+    .profile-ring {
+      width: min(410px, 82vw);
+
+      aspect-ratio: 1;
+
+      padding: 9px;
+
+      border-radius: 50%;
+
+      background:
+        linear-gradient(
+          135deg,
+          white,
+          var(--pink),
+          var(--purple)
+        );
+
+      box-shadow:
+        0 30px 100px rgba(139, 92, 246, 0.25);
+
+      animation: floating 4s ease-in-out infinite;
+    }
+
+    .profile-ring img {
+      width: 100%;
+      height: 100%;
+
+      object-fit: cover;
+
+      border-radius: 50%;
+
+      border: 8px solid var(--bg);
+    }
+
+    .float-card {
+      position: absolute;
+
+      bottom: 15px;
+      left: 2%;
+
+      padding: 17px 20px;
+
+      border-radius: 18px;
+
+      background: rgba(17, 19, 27, 0.9);
+
+      border: 1px solid var(--border);
+
+      backdrop-filter: blur(15px);
+
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    }
+
+    .float-card strong {
+      display: block;
+
+      font-size: 25px;
+    }
+
+    .float-card small {
+      color: var(--muted);
+    }
+
+    @keyframes floating {
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-12px);
+      }
+    }
+
+    /* =========================
+       SECTION
+    ========================== */
+
+    section {
+      padding: 100px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+
+      gap: 30px;
+
+      margin-bottom: 40px;
+    }
+
+    .kicker {
+      color: #ff7fae;
+
+      font-size: 12px;
+
+      font-weight: 900;
+
+      letter-spacing: 0.16em;
+
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin-top: 8px;
+
+      font-size: clamp(36px, 5vw, 60px);
+
+      line-height: 1;
+
+      letter-spacing: -0.06em;
+    }
+
+    .section-head p {
+      max-width: 450px;
+
+      color: var(--muted);
+    }
+
+    /* =========================
+       STATS
+    ========================== */
+
+    .stats {
+      display: grid;
+
+      grid-template-columns: repeat(4, 1fr);
+
+      overflow: hidden;
+
+      border: 1px solid var(--border);
+
+      border-radius: var(--radius);
+
+      background: rgba(255, 255, 255, 0.025);
+    }
+
+    .stat {
+      padding: 32px;
+
+      border-right: 1px solid var(--border);
+    }
+
+    .stat:last-child {
+      border-right: 0;
+    }
+
+    .stat b {
+      font-size: 42px;
+
+      letter-spacing: -0.05em;
+    }
+
+    .stat span {
+      display: block;
+
+      color: var(--muted);
+    }
+
+    /* =========================
+       SERVICES
+    ========================== */
+
+    .services {
+      display: grid;
+
+      grid-template-columns: repeat(4, 1fr);
+
+      gap: 17px;
+    }
+
+    .service {
+      min-height: 230px;
+
+      padding: 28px;
+
+      border-radius: 22px;
+
+      border: 1px solid var(--border);
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.055),
+          rgba(255, 255, 255, 0.02)
+        );
+
+      transition: 0.35s;
+    }
+
+    .service:hover {
+      transform: translateY(-8px);
+
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .icon {
+      font-size: 35px;
+
+      margin-bottom: 42px;
+    }
+
+    .service h3 {
+      font-size: 20px;
+    }
+
+    .service p {
+      margin-top: 8px;
+
+      color: var(--muted);
+
+      font-size: 14px;
+    }
+
+    /* =========================
+       PORTFOLIO
+    ========================== */
+
+    .work-grid {
+      display: grid;
+
+      grid-template-columns: repeat(4, 1fr);
+
+      gap: 15px;
+    }
+
+    .work {
+      position: relative;
+
+      overflow: hidden;
+
+      aspect-ratio: 1;
+
+      border-radius: 22px;
+
+      border: 1px solid var(--border);
+
+      background: #111;
+    }
+
+    .work img {
+      width: 100%;
+      height: 100%;
+
+      object-fit: cover;
+
+      transition: 0.5s;
+    }
+
+    .work:hover img {
+      transform: scale(1.08);
+    }
+
+    .work::after {
+      content: "View on Instagram ↗";
+
+      position: absolute;
+
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+
+      padding: 11px;
+
+      text-align: center;
+
+      border-radius: 12px;
+
+      background: rgba(0, 0, 0, 0.7);
+
+      opacity: 0;
+
+      transition: 0.3s;
+
+      font-weight: 800;
+    }
+
+    .work:hover::after {
+      opacity: 1;
+    }
+
+    /* =========================
+       WHY ME
+    ========================== */
+
+    .why-grid {
+      display: grid;
+
+      grid-template-columns: repeat(3, 1fr);
+
+      gap: 18px;
+    }
+
+    .why-card {
+      padding: 30px;
+
+      border: 1px solid var(--border);
+
+      border-radius: 22px;
+
+      background: rgba(255, 255, 255, 0.035);
+    }
+
+    .why-number {
+      font-size: 45px;
+
+      font-weight: 900;
+
+      background: linear-gradient(
+        90deg,
+        var(--pink),
+        var(--purple)
+      );
+
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .why-card h3 {
+      margin-top: 10px;
+
+      font-size: 21px;
+    }
+
+    .why-card p {
+      margin-top: 8px;
+
+      color: var(--muted);
+    }
+
+    /* =========================
+       PACKAGES
+    ========================== */
+
+    .packages {
+      display: grid;
+
+      grid-template-columns: repeat(3, 1fr);
+
+      gap: 18px;
+    }
+
+    .package {
+      position: relative;
+
+      padding: 35px;
+
+      border: 1px solid var(--border);
+
+      border-radius: 25px;
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.06),
+          rgba(255, 255, 255, 0.025)
+        );
+
+      transition: 0.3s;
+    }
+
+    .package:hover {
+      transform: translateY(-8px);
+    }
+
+    .package.featured {
+      border-color: rgba(255, 77, 141, 0.5);
+
+      box-shadow:
+        0 25px 70px rgba(255, 77, 141, 0.12);
+    }
+
+    .popular {
+      position: absolute;
+
+      top: 18px;
+      right: 18px;
+
+      padding: 6px 10px;
+
+      border-radius: 999px;
+
+      background: var(--pink);
+
+      font-size: 11px;
+
+      font-weight: 900;
+    }
+
+    .package h3 {
+      font-size: 24px;
+    }
+
+    .package-price {
+      margin: 18px 0;
+
+      font-size: 34px;
+
+      font-weight: 900;
+    }
+
+    .package-price span {
+      color: var(--muted);
+
+      font-size: 13px;
+
+      font-weight: normal;
+    }
+
+    .package ul {
+      list-style: none;
+
+      margin: 25px 0;
+    }
+
+    .package li {
+      padding: 9px 0;
+
+      color: #d4d7df;
+
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .package li::before {
+      content: "✓";
+
+      margin-right: 10px;
+
+      color: var(--green);
+
+      font-weight: 900;
+    }
+
+    /* =========================
+       ABOUT
+    ========================== */
+
+    .about {
+      display: grid;
+
+      grid-template-columns: 0.8fr 1.2fr;
+
+      gap: 60px;
+
+      align-items: start;
+    }
+
+    .about-card {
+      padding: 32px;
+
+      border: 1px solid var(--border);
+
+      border-radius: var(--radius);
+
+      background: rgba(255, 255, 255, 0.035);
+    }
+
+    .about-card p {
+      margin-bottom: 18px;
+
+      color: var(--muted);
+
+      font-size: 17px;
+    }
+
+    .pill-row {
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 10px;
+
+      margin-top: 25px;
+    }
+
+    .pill {
+      padding: 9px 14px;
+
+      border: 1px solid var(--border);
+
+      border-radius: 999px;
+
+      color: #dfe2ea;
+
+      font-size: 13px;
+    }
+
+    /* =========================
+       TESTIMONIALS
+    ========================== */
+
+    .testimonials {
+      display: grid;
+
+      grid-template-columns: repeat(3, 1fr);
+
+      gap: 18px;
+    }
+
+    .testimonial {
+      padding: 30px;
+
+      border: 1px solid var(--border);
+
+      border-radius: 22px;
+
+      background: rgba(255, 255, 255, 0.035);
+    }
+
+    .stars {
+      color: #ffd166;
+
+      letter-spacing: 3px;
+    }
+
+    .testimonial p {
+      margin: 20px 0;
+
+      color: #d6d8e0;
+    }
+
+    .person {
+      display: flex;
+
+      align-items: center;
+
+      gap: 12px;
+    }
+
+    .person-avatar {
+      width: 42px;
+      height: 42px;
+
+      border-radius: 50%;
+
+      background:
+        linear-gradient(
+          135deg,
+          var(--pink),
+          var(--purple)
+        );
+    }
+
+    .person small {
+      display: block;
+
+      color: var(--muted);
+    }
+
+    /* =========================
+       FAQ
+    ========================== */
+
+    .faq {
+      max-width: 850px;
+
+      margin: auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-question {
+      width: 100%;
+
+      padding: 22px 0;
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      background: none;
+
+      border: 0;
+
+      color: white;
+
+      text-align: left;
+
+      cursor: pointer;
+
+      font-size: 17px;
+
+      font-weight: 800;
+    }
+
+    .faq-answer {
+      max-height: 0;
+
+      overflow: hidden;
+
+      color: var(--muted);
+
+      transition: 0.4s;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 200px;
+
+      padding-bottom: 20px;
+    }
+
+    .faq-plus {
+      font-size: 25px;
+
+      transition: 0.3s;
+    }
+
+    .faq-item.active .faq-plus {
+      transform: rotate(45deg);
+    }
+
+    /* =========================
+       CONTACT
+    ========================== */
+
+    .contact {
+      padding: 55px;
+
+      border: 1px solid var(--border);
+
+      border-radius: 32px;
+
+      background:
+        radial-gradient(
+          circle at 90% 10%,
+          rgba(139, 92, 246, 0.25),
+          transparent 35%
+        ),
+        radial-gradient(
+          circle at 10% 100%,
+          rgba(255, 77, 141, 0.18),
+          transparent 35%
+        ),
+        rgba(255, 255, 255, 0.035);
+    }
+
+    .contact-grid {
+      display: grid;
+
+      grid-template-columns: 1fr 1fr;
+
+      gap: 50px;
+
+      align-items: start;
+    }
+
+    .contact p {
+      margin-top: 15px;
+
+      color: var(--muted);
+
+      max-width: 600px;
+    }
+
+    .contact-info {
+      margin-top: 35px;
+    }
+
+    .contact-line {
+      display: flex;
+
+      gap: 14px;
+
+      align-items: center;
+
+      margin: 17px 0;
+
+      color: #d8dae1;
+    }
+
+    .contact-icon {
+      width: 42px;
+      height: 42px;
+
+      display: grid;
+      place-items: center;
+
+      border-radius: 12px;
+
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .form {
+      display: grid;
+
+      gap: 13px;
+    }
+
+    .form input,
+    .form textarea,
+    .form select {
+      width: 100%;
+
+      padding: 15px;
+
+      border: 1px solid var(--border);
+
+      border-radius: 13px;
+
+      background: rgba(255, 255, 255, 0.05);
+
+      color: white;
+
+      outline: none;
+    }
+
+    .form textarea {
+      min-height: 130px;
+
+      resize: vertical;
+    }
+
+    .form input:focus,
+    .form textarea:focus,
+    .form select:focus {
+      border-color: var(--pink);
+    }
+
+    /* =========================
+       INSTAGRAM CTA
+    ========================== */
+
+    .instagram {
+      text-align: center;
+
+      padding: 100px 20px;
+    }
+
+    .instagram-box {
+      max-width: 900px;
+
+      margin: auto;
+
+      padding: 60px 30px;
+
+      border: 1px solid var(--border);
+
+      border-radius: 30px;
+
+      background:
+        radial-gradient(
+          circle at 50% 0%,
+          rgba(255, 77, 141, 0.18),
+          transparent 45%
+        );
+    }
+
+    .instagram-box p {
+      margin: 18px auto 28px;
+
+      max-width: 600px;
+
+      color: var(--muted);
+    }
+
+    .handle {
+      color: #ff79a9;
+
+      font-weight: 900;
+    }
+
+    /* =========================
+       FOOTER
+    ========================== */
+
+    footer {
+      padding: 40px 0 55px;
+
+      border-top: 1px solid var(--border);
+
+      color: var(--muted);
+
+      font-size: 14px;
+    }
+
+    .footer-row {
+      display: flex;
+
+      justify-content: space-between;
+
+      gap: 20px;
+    }
+
+    .socials {
+      display: flex;
+
+      gap: 15px;
+    }
+
+    .socials a:hover {
+      color: white;
+    }
+
+    /* =========================
+       REVEAL ANIMATION
+    ========================== */
+
+    .reveal {
+      opacity: 0;
+
+      transform: translateY(30px);
+
+      transition: 0.8s;
+    }
+
+    .reveal.show {
+      opacity: 1;
+
+      transform: translateY(0);
+    }
+
+    /* =========================
+       RESPONSIVE
+    ========================== */
+
+    @media (max-width: 1000px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-wrap {
+        order: -1;
+      }
+
+      .services {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .work-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stat:nth-child(2) {
+        border-right: 0;
+      }
+
+      .stat:nth-child(1),
+      .stat:nth-child(2) {
+        border-bottom: 1px solid var(--border);
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+      }
+
+      .packages,
+      .testimonials,
+      .why-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        width: min(var(--max), calc(100% - 28px));
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .menu {
+        display: block;
+      }
+
+      .nav-links.open {
+        position: absolute;
+
+        top: 78px;
+        left: 0;
+        right: 0;
+
+        display: flex;
+
+        flex-direction: column;
+
+        padding: 22px;
+
+        background: #0b0c10;
+
+        border-bottom: 1px solid var(--border);
+      }
+
+      .hero {
+        padding-top: 125px;
+      }
+
+      h1 {
+        font-size: 55px;
+      }
+
+      .hero-copy {
+        font-size: 16px;
+      }
+
+      .stats,
+      .services,
+      .work-grid,
+      .packages,
+      .testimonials,
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stat {
+        border-right: 0 !important;
+
+        border-bottom: 1px solid var(--border);
+      }
+
+      .stat:last-child {
+        border-bottom: 0;
+      }
+
+      .section-head {
+        display: block;
+      }
+
+      .section-head .btn {
+        margin-top: 20px;
+      }
+
+      .contact {
+        padding: 30px 22px;
+      }
+
+      .footer-row {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================
+       NAVBAR
+  ========================== -->
+
+  <nav class="nav" id="nav">
+
+    <div class="container nav-inner">
+
+      <a href="#home" class="brand">
+        KALPESH<span>.</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Portfolio</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+
+        <a
+          class="nav-cta"
+          href="https://www.instagram.com/kalpya.vloger/"
+          target="_blank"
+          rel="noopener"
+        >
+          Instagram ↗
+        </a>
+
+      </div>
+
+      <button class="menu" id="menu">
+        ☰
+      </button>
+
+    </div>
+
+  </nav>
+
+
+  <main>
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="hero" id="home">
+
+      <div class="container hero-grid">
+
+        <div class="reveal">
+
+          <div class="eyebrow">
+            <span class="dot"></span>
+            Surat, Gujarat · Full-time Creator
+          </div>
+
+          <h1>
+            Stories that
+            <span class="gradient">
+              people remember.
+            </span>
+          </h1>
+
+          <p class="hero-copy">
+
+            I'm <strong>Kalpesh Patil</strong>,
+            a full-time Instagram creator behind
+            <strong>@kalpya.vloger</strong>.
+
+            I create engaging content around
+            food, fashion, travel, lifestyle and
+            everyday experiences.
+
+          </p>
+
+          <div class="buttons">
+
+            <a
+              class="btn primary"
+              href="https://www.instagram.com/kalpya.vloger/"
+              target="_blank"
+            >
+              Follow @kalpya.vloger ↗
+            </a>
+
+            <a class="btn secondary" href="#contact">
+              Work With Me
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <div class="profile-wrap reveal">
+
+          <div class="profile-ring">
+
+            <!-- YOUR PROFILE IMAGE -->
+            <img
+              src="assetsprofile.jpg.png"
+              alt="Kalpesh Patil"
+            />
+
+          </div>
+
+          <div class="float-card">
+
+            <strong>41K+</strong>
+
+            <small>
+              Instagram Followers
+            </small>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         STATS
+    ========================== -->
+
+    <section>
+
+      <div class="container reveal">
+
+        <div class="stats">
+
+          <div class="stat">
+            <b>41K+</b>
+            <span>Followers</span>
+          </div>
+
+          <div class="stat">
+            <b>185+</b>
+            <span>Posts</span>
+          </div>
+
+          <div class="stat">
+            <b>4+</b>
+            <span>Content Niches</span>
+          </div>
+
+          <div class="stat">
+            <b>100%</b>
+            <span>Creator Energy</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         SERVICES
+    ========================== -->
+
+    <section id="services">
+
+      <div class="container">
+
+        <div class="section-head reveal">
+
+          <div>
+
+            <div class="kicker">
+              What I Create
+            </div>
+
+            <h2>
+              Content built
+              for attention.
+            </h2>
+
+          </div>
+
+          <p>
+            I turn real experiences, products,
+            restaurants and destinations into
+            engaging short-form stories.
+          </p>
+
+        </div>
+
+
+        <div class="services">
+
+          <article class="service reveal">
+
+            <div class="icon">🍜</div>
+
+            <h3>
+              Food & Restaurants
+            </h3>
+
+            <p>
+              Restaurant visits, food reviews,
+              new launches, menu features and
+              promotional reels.
+            </p>
+
+          </article>
+
+
+          <article class="service reveal">
+
+            <div class="icon">👟</div>
+
+            <h3>
+              Fashion & Lifestyle
+            </h3>
+
+            <p>
+              Fashion products, styling,
+              lifestyle experiences and
+              brand storytelling.
+            </p>
+
+          </article>
+
+
+          <article class="service reveal">
+
+            <div class="icon">✈️</div>
+
+            <h3>
+              Travel & Places
+            </h3>
+
+            <p>
+              Destination videos, hotel visits,
+              local discoveries and travel
+              experiences.
+            </p>
+
+          </article>
+
+
+          <article class="service reveal">
+
+            <div class="icon">🎥</div>
+
+            <h3>
+              Personal Vlogging
+            </h3>
+
+            <p>
+              Relatable day-to-day experiences
+              and personality-driven content.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         WHY BRANDS
+    ========================== -->
+
+    <section>
+
+      <div class="container">
+
+        <div class="section-head reveal">
+
+          <div>
+
+            <div class="kicker">
+              Why Work With Me
+            </div>
+
+            <h2>
+              More than just
+              another promotion.
+            </h2>
+
+          </div>
+
+        </div>
+
+
+        <div class="why-grid">
+
+          <div class="why-card reveal">
+
+            <div class="why-number">
+              01
+            </div>
+
+            <h3>
+              Authentic Content
+            </h3>
+
+            <p>
+              I keep promotional content natural,
+              relatable and creator-driven.
+            </p>
+
+          </div>
+
+
+          <div class="why-card reveal">
+
+            <div class="why-number">
+              02
+            </div>
+
+            <h3>
+              Local Audience
+            </h3>
+
+            <p>
+              Strong focus on Surat and local
+              food, fashion and lifestyle audiences.
+            </p>
+
+          </div>
+
+
+          <div class="why-card reveal">
+
+            <div class="why-number">
+              03
+            </div>
+
+            <h3>
+              Scroll-Stopping Reels
+            </h3>
+
+            <p>
+              Content designed to grab attention
+              quickly and encourage engagement.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         PORTFOLIO
+    ========================== -->
+
+    <section id="work">
+
+      <div class="container">
+
+        <div class="section-head reveal">
+
+          <div>
+
+            <div class="kicker">
+              Selected Work
+            </div>
+
+            <h2>
+              A glimpse of my feed.
+            </h2>
+
+          </div>
+
+          <a
+            class="btn secondary"
+            href="https://www.instagram.com/kalpya.vloger/"
+            target="_blank"
+          >
+            See Full Instagram ↗
+          </a>
+
+        </div>
+
+
+        <div class="work-grid">
+
+          <a
+            class="work reveal"
+            href="https://www.instagram.com/kalpya.vloger/"
+            target="_blank"
+          >
+
+            <img
+              src="assetswork-1.png"
+              alt="Food Content"
+            />
+
+          </a>
+
+
+          <a
+            class="work reveal"
+            href="https://www.instagram.com/kalpya.vloger/"
+            target="_blank"
+          >
+
+            <img
+              src="assetswoek-4.png"
+              alt="Restaurant Content"
+            />
+
+          </a>
+
+
+          <a
+            class="work reveal"
+            href="https://www.instagram.com/kalpya.vloger/"
+            target="_blank"
+          >
+
+            <img
+              src="assetswork-3.png"
+              alt="Fashion Content"
+            />
+
+          </a>
+
+
+          <a
+            class="work reveal"
+            href="https://www.instagram.com/kalpya.vloger/"
+            target="_blank"
+          >
+
+            <img
+              src="assetswork-2.png"
+              alt="Travel Content"
+            />
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT
+    ========================== -->
+
+    <section id="about">
+
+      <div class="container about">
+
+        <div class="reveal">
+
+          <div class="kicker">
+            About Me
+          </div>
+
+          <h2>
+            Local energy.
+            Big creator mindset.
+          </h2>
+
+        </div>
+
+
+        <div class="about-card reveal">
+
+          <p>
+
+            Based in <strong>Surat, Gujarat</strong>,
+            I create content that turns everyday
+            experiences into engaging stories.
+
+          </p>
+
+          <p>
+
+            My goal is simple:
+            make people stop scrolling,
+            feel something and remember
+            the brand or place behind the content.
+
+          </p>
+
+          <p>
+
+            Whether it's a food collaboration,
+            fashion feature, travel experience,
+            event or personal vlog, I bring
+            natural on-camera energy and
+            creator-first storytelling.
+
+          </p>
+
+
+          <div class="pill-row">
+
+            <span class="pill">
+              Instagram Reels
+            </span>
+
+            <span class="pill">
+              Brand Promotions
+            </span>
+
+            <span class="pill">
+              Food Reviews
+            </span>
+
+            <span class="pill">
+              Travel
+            </span>
+
+            <span class="pill">
+              Fashion
+            </span>
+
+            <span class="pill">
+              Lifestyle
+            </span>
+
+            <span class="pill">
+              Events
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         PACKAGES
+    ========================== -->
+
+    <section id="packages">
+
+      <div class="container">
+
+        <div class="section-head reveal">
+
+          <div>
+
+            <div class="kicker">
+              Collaboration
+            </div>
+
+            <h2>
+              Promotion packages.
+            </h2>
+
+          </div>
+
+          <p>
+            Flexible options for restaurants,
+            brands, businesses, events and
+            lifestyle campaigns.
+          </p>
+
+        </div>
+
+
+        <div class="packages">
+
+          <div class="package reveal">
+
+            <h3>
+              Starter
+            </h3>
+
+            <div class="package-price">
+              ₹5K+
+              <span>
+                / campaign
+              </span>
+            </div>
+
+            <ul>
+
+              <li>
+                1 Promotional Reel
+              </li>
+
+              <li>
+                Story Promotion
+              </li>
+
+              <li>
+                Basic Editing
+              </li>
+
+              <li>
+                Instagram Tag
+              </li>
+
+            </ul>
+
+            <a
+              href="#contact"
+              class="btn secondary"
+            >
+              Enquire Now
+            </a>
+
+          </div>
+
+
+          <div class="package featured reveal">
+
+            <div class="popular">
+              POPULAR
+            </div>
+
+            <h3>
+              Growth
+            </h3>
+
+            <div class="package-price">
+              ₹10K+
+              <span>
+                / campaign
+              </span>
+            </div>
+
+            <ul>
+
+              <li>
+                2 Promotional Reels
+              </li>
+
+              <li>
+                Multiple Stories
+              </li>
+
+              <li>
+                Creative Concept
+              </li>
+
+              <li>
+                Professional Editing
+              </li>
+
+              <li>
+                Brand Tag & CTA
+              </li>
+
+            </ul>
+
+            <a
+              href="#contact"
+              class="btn primary"
+            >
+              Enquire Now
+            </a>
+
+          </div>
+
+
+          <div class="package reveal">
+
+            <h3>
+              Premium
+            </h3>
+
+            <div class="package-price">
+              Custom
+              <span>
+                / campaign
+              </span>
+            </div>
+
+            <ul>
+
+              <li>
+                Complete Campaign
+              </li>
+
+              <li>
+                Multiple Reels
+              </li>
+
+              <li>
+                Stories & Promotion
+              </li>
+
+              <li>
+                Event Coverage
+              </li>
+
+              <li>
+                Custom Brand Strategy
+              </li>
+
+            </ul>
+
+            <a
+              href="#contact"
+              class="btn secondary"
+            >
+              Contact Me
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         TESTIMONIALS
+    ========================== -->
+
+    <section>
+
+      <div class="container">
+
+        <div class="section-head reveal">
+
+          <div>
+
+            <div class="kicker">
+              Testimonials
+            </div>
+
+            <h2>
+              What people say.
+            </h2>
+
+          </div>
+
+        </div>
+
+
+        <div class="testimonials">
+
+          <div class="testimonial reveal">
+
+            <div class="stars">
+              ★★★★★
+            </div>
+
+            <p>
+              "Great energy and very natural
+              content. The collaboration felt
+              genuine and engaging."
+            </p>
+
+            <div class="person">
+
+              <div class="person-avatar"></div>
+
+              <div>
+                Brand Partner
+                <small>
+                  Surat
+                </small>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="testimonial reveal">
+
+            <div class="stars">
+              ★★★★★
+            </div>
+
+            <p>
+              "The reel captured our place
+              perfectly and brought great
+              attention to our business."
+            </p>
+
+            <div class="person">
+
+              <div class="person-avatar"></div>
+
+              <div>
+                Restaurant Partner
+                <small>
+                  Food Business
+                </small>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="testimonial reveal">
+
+            <div class="stars">
+              ★★★★★
+            </div>
+
+            <p>
+              "Professional, energetic and
+              easy to work with. Would
+              definitely collaborate again."
+            </p>
+
+            <div class="person">
+
+              <div class="person-avatar"></div>
+
+              <div>
+                Collaboration Partner
+                <small>
+                  Gujarat
+                </small>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         FAQ
+    ========================== -->
+
+    <section>
+
+      <div class="container">
+
+        <div class="section-head reveal">
+
+          <div>
+
+            <div class="kicker">
+              FAQ
+            </div>
+
+            <h2>
+              Frequently asked.
+            </h2>
+
+          </div>
+
+        </div>
+
+
+        <div class="faq">
+
+          <div class="faq-item">
+
+            <button class="faq-question">
+
+              Do you work with restaurants?
+
+              <span class="faq-plus">
+                +
+              </span>
+
+            </button>
+
+            <div class="faq-answer">
+
+              Yes. I create restaurant reviews,
+              food reels, launch promotions,
+              menu content and experience-based
+              videos.
+
+            </div>
+
+          </div>
+
+
+          <div class="faq-item">
+
+            <button class="faq-question">
+
+              Do you cover events?
+
+              <span class="faq-plus">
+                +
+              </span>
+
+            </button>
+
+            <div class="faq-answer">
+
+              Yes. Event coverage, fashion events,
+              launches, openings and special
+              experiences can be covered.
+
+            </div>
+
+          </div>
+
+
+          <div class="faq-item">
+
+            <button class="faq-question">
+
+              How can a brand collaborate?
+
+              <span class="faq-plus">
+                +
+              </span>
+
+            </button>
+
+            <div class="faq-answer">
+
+              Simply send a DM on Instagram or
+              submit the collaboration form below.
+              We can discuss your campaign,
+              requirements and budget.
+
+            </div>
+
+          </div>
+
+
+          <div class="faq-item">
+
+            <button class="faq-question">
+
+              Do you create custom packages?
+
+              <span class="faq-plus">
+                +
+              </span>
+
+            </button>
+
+            <div class="faq-answer">
+
+              Yes. Campaign packages can be
+              customized according to your brand,
+              number of reels, stories, event
+              coverage and campaign goals.
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         INSTAGRAM CTA
+    ========================== -->
+
+    <section class="instagram">
+
+      <div class="instagram-box reveal">
+
+        <div class="kicker">
+          Follow The Journey
+        </div>
+
+        <h2>
+          Let's connect on Instagram.
+        </h2>
+
+        <p>
+
+          Follow my journey for food discoveries,
+          fashion, travel, lifestyle and
+          behind-the-scenes creator moments.
+
+        </p>
+
+        <div class="handle">
+          @kalpya.vloger
+        </div>
+
+        <br />
+
+        <a
+          class="btn primary"
+          href="https://www.instagram.com/kalpya.vloger/"
+          target="_blank"
+        >
+          Open Instagram ↗
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT
+    ========================== -->
+
+    <section id="contact">
+
+      <div class="container">
+
+        <div class="contact">
+
+          <div class="contact-grid">
+
+            <div class="reveal">
+
+              <div class="kicker">
+                Let's Collaborate
+              </div>
+
+              <h2>
+                Have a story
+                worth sharing?
+              </h2>
+
+              <p>
+
+                For paid promotions,
+                collaborations, food features,
+                events, travel campaigns or
+                brand partnerships, get in touch.
+
+              </p>
+
+
+              <div class="contact-info">
+
+                <div class="contact-line">
+
+                  <div class="contact-icon">
+                    📍
+                  </div>
+
+                  <div>
+                    Surat, Gujarat
+                  </div>
+
+                </div>
+
+
+                <div class="contact-line">
+
+                  <div class="contact-icon">
+                    📸
+                  </div>
+
+                  <div>
+                    @kalpya.vloger
+                  </div>
+
+                </div>
+
+
+                <div class="contact-line">
+
+                  <div class="contact-icon">
+                    💼
+                  </div>
+
+                  <div>
+                    Brand Collaborations
+                  </div>
+
+                </div>
+
+              </div>
+
+
+              <br />
+
+              <a
+                class="btn primary"
+                href="https://www.instagram.com/kalpya.vloger/"
+                target="_blank"
+              >
+                DM Me on Instagram ↗
+              </a>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+
+            <form
+              class="form reveal"
+              id="contactForm"
+            >
+
+              <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+              />
+
+              <input
+                type="text"
+                id="brand"
+                placeholder="Brand / Business Name"
+                required
+              />
+
+              <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required
+              />
+
+              <select id="service">
+
+                <option value="">
+                  Select Collaboration Type
+                </option>
+
+                <option>
+                  Food Promotion
+                </option>
+
+                <option>
+                  Fashion Promotion
+                </option>
+
+                <option>
+                  Travel Collaboration
+                </option>
+
+                <option>
+                  Event Coverage
+                </option>
+
+                <option>
+                  Instagram Reel
+                </option>
+
+                <option>
+                  Other
+                </option>
+
+              </select>
+
+
+              <textarea
+                id="message"
+                placeholder="Tell me about your campaign..."
+                required
+              ></textarea>
+
+
+              <button
+                type="submit"
+                class="btn primary"
+              >
+                Send Collaboration Request ↗
+              </button>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+
+  <footer>
+
+    <div class="container footer-row">
+
+      <span>
+        © 2026 Kalpesh Patil · Kalpya.vloger
+      </span>
+
+      <div class="socials">
+
+        <a href="#home">
+          Home
+        </a>
+
+        <a href="#about">
+          About
+        </a>
+
+        <a
+          href="https://www.instagram.com/kalpya.vloger/"
+          target="_blank"
+        >
+          Instagram
+        </a>
+
+        <a href="#contact">
+          Contact
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- =========================
+       JAVASCRIPT
+  ========================== -->
+
+  <script>
+
+    /* =========================
+       NAVBAR SCROLL
+    ========================== */
+
+    const nav = document.getElementById("nav");
+
+    window.addEventListener("scroll", () => {
+
+      if (window.scrollY > 15) {
+        nav.classList.add("scrolled");
+      } else {
+        nav.classList.remove("scrolled");
+      }
+
+    });
+
+
+    /* =========================
+       MOBILE MENU
+    ========================== */
+
+    const menu =
+      document.getElementById("menu");
+
+    const links =
+      document.getElementById("navLinks");
+
+    menu.addEventListener("click", () => {
+
+      links.classList.toggle("open");
+
+    });
+
+
+    document
+      .querySelectorAll(".nav-links a")
+      .forEach((link) => {
+
+        link.addEventListener("click", () => {
+
+          links.classList.remove("open");
+
+        });
+
+      });
+
+
+    /* =========================
+       FAQ
+    ========================== */
+
+    document
+      .querySelectorAll(".faq-question")
+      .forEach((question) => {
+
+        question.addEventListener("click", () => {
+
+          const item =
+            question.parentElement;
+
+          document
+            .querySelectorAll(".faq-item")
+            .forEach((other) => {
+
+              if (other !== item) {
+                other.classList.remove("active");
+              }
+
+            });
+
+          item.classList.toggle("active");
+
+        });
+
+      });
+
+
+    /* =========================
+       SCROLL REVEAL
+    ========================== */
+
+    const observer =
+      new IntersectionObserver(
+        (entries) => {
+
+          entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+
+              entry.target.classList.add("show");
+
+              observer.unobserve(entry.target);
+
+            }
+
+          });
+
+        },
+        {
+          threshold: 0.12
+        }
+      );
+
+
+    document
+      .querySelectorAll(".reveal")
+      .forEach((element) => {
+
+        observer.observe(element);
+
+      });
+
+
+    /* =========================
+       CONTACT FORM
+    ========================== */
+
+    document
+      .getElementById("contactForm")
+      .addEventListener("submit", function (e) {
+
+        e.preventDefault();
+
+        const name =
+          document.getElementById("name").value;
+
+        const brand =
+          document.getElementById("brand").value;
+
+        const email =
+          document.getElementById("email").value;
+
+        const service =
+          document.getElementById("service").value;
+
+        const message =
+          document.getElementById("message").value;
+
+
+        const instagramURL =
+          "https://www.instagram.com/kalpya.vloger/";
+
+
+        alert(
+          "Thank you " +
+          name +
+          "!\n\n" +
+          "Your collaboration request has been prepared.\n\n" +
+          "Brand: " +
+          brand +
+          "\n" +
+          "Email: " +
+          email +
+          "\n" +
+          "Service: " +
+          service +
+          "\n\n" +
+          "Please send the details to @kalpya.vloger on Instagram."
+        );
+
+
+        window.open(
+          instagramURL,
+          "_blank"
+        );
+
+        this.reset();
+
+      });
+
+  </script>
+
+</body>
+</html>
